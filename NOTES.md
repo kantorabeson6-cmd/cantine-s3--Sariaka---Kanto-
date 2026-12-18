@@ -7,7 +7,7 @@
 | Étudiant A |RABEMAROKOTO RABESON Kanto| ETU 4708 |kantorabeson6-cmd|
 | Étudiant B |JAONA Mejaniavo Henikasina Sariaka| ETU 4764 |JAONASariaka |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/kantorabeson6-cmd/cantine-s3--Sariaka---Kanto-
 
 ---
 

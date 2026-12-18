@@ -73,6 +73,47 @@ Flight::route('POST /reserver', function () {
         }
     }
 
+    // R2 : vérification du format des dates.
+if ($erreur === null) {
+    if (
+        !preg_match('/^\d{4}-\d{2}-\d{2}$/', $dateDebut) ||
+        !preg_match('/^\d{4}-\d{2}-\d{2}$/', $dateFin)
+    ) {
+        $erreur = "R2 : Les dates doivent respecter le format AAAA-MM-JJ.";
+    }
+}
+
+// R2 : vérification de l'existence réelle des dates.
+if ($erreur === null) {
+    $debut = DateTime::createFromFormat('!Y-m-d', $dateDebut);
+    $fin = DateTime::createFromFormat('!Y-m-d', $dateFin);
+
+    if (
+        !$debut ||
+        !$fin ||
+        $debut->format('Y-m-d') !== $dateDebut ||
+        $fin->format('Y-m-d') !== $dateFin
+    ) {
+        $erreur = "R2 : Une ou plusieurs dates sont invalides.";
+    }
+}
+
+// R2 : la date de fin doit être supérieure ou égale à la date de début.
+if ($erreur === null) {
+    if ($fin < $debut) {
+        $erreur = "R2 : La date de fin ne peut pas être avant la date de début.";
+    }
+}
+
+// R2 : la durée maximale est de 5 jours inclusifs.
+if ($erreur === null) {
+    $duree = $debut->diff($fin)->days + 1;
+
+    if ($duree > 5) {
+        $erreur = "R2 : La réservation ne peut pas dépasser 5 jours.";
+    }
+}
+
     // Affichage du résultat des contrôles.
 if ($erreur !== null) {
     $message = $erreur;

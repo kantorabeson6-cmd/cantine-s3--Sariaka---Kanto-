@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |RABEMAROKOTO RABESON Kanto| ETU 4708 |kantorabeson6-cmd|
+| Étudiant B |JAONA Mejaniavo Henikasina Sariaka| ETU 4764 |JAONASariaka |
 
 Adresse du dépôt public : 
 

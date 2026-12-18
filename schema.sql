@@ -1,4 +1,4 @@
-000111111111111111111111111111112200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001-- Cantine Tsara Sakafo : structure de la base (SQLite)
+-- Cantine Tsara Sakafo : structure de la base (SQLite)
 -- Tous les montants sont des entiers, en Ariary.
 -- Toutes les dates sont au format texte AAAA-MM-JJ.
 
